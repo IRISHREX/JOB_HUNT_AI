@@ -1,0 +1,130 @@
+# Agent Operating Guide — Sohel Islam Cybersecurity Job Hunt
+
+> This file is the single source of truth for any AI agent assisting **Sohel Islam** with daily cybersecurity job hunting and applications. Follow every rule accurately—never invent credentials, certifications, salaries, or submitted statuses.
+
+---
+
+## 1. Candidate Profile & Standing
+
+| Field | Value |
+|---|---|
+| **Full Name** | Sohel Islam |
+| **Location / Time Zone** | Hyderabad, Telangana, India (`IST`, UTC+5:30 — 1.5 hrs ahead of UAE `GST`) |
+| **Phone** | `(+91) 9609436103` |
+| **Email** | `sohelislambackup@gmail.com` |
+| **LinkedIn URL** *(for required ATS fields only)* | `https://www.linkedin.com/in/sohel-islam-7491341a3` |
+| **Total IT Experience** | **5+ years** (Jul 2020 – Present) |
+| **Hands-on AppSec / DevSecOps Experience** | **1–2 years** *(mark `1–2 years` on screening dropdowns)* |
+| **Current Role** | Senior Software Engineer — Application Security Engineer (Client: **CBRE**), Techstar Software Development India Pvt Ltd (Jan 2026 – Present) |
+| **Past Enterprise Clients** | CBRE, Dell EMC, IBM, Capgemini, JM Financial (`BlinkX.in` trading platform) |
+| **Core Security Skills** | Application Security, L3 Managed Services Security Ops, Vulnerability Remediation, Security Patching, AI Security Checks, Release-Gate Compliance, HashiCorp Vault Migration, Achilles Migration, Spring Security, AWS (EC2, IAM, S3, ECS), Splunk Integration, GitLab CI/CD |
+| **Backend / Cloud / Web Stack** | Java, Core Java, Spring Boot, Spring MVC, Reactive Spring, Microservices, RESTful APIs, Node.js, Express.js, Python, TypeScript, JavaScript, React.js, Next.js, Angular, Vue.js, MySQL, PostgreSQL, MS SQL, MongoDB, Firebase/Firestore, AWS, Azure, Linux, Redis |
+| **Education** | MCA — IGNOU, Delhi (2025) • B.Tech / B.E. — JNTUH (2020) • 12th & 10th — West Bengal (2015, 2013) |
+| **Certifications & Training** | **CompTIA Security+ (In Progress — preparing / scheduling exam soon)** *(NEVER claim already certified)* • **Ethical Hacking Training (Completed Coursework)** • Full Stack Java Development |
+| **Languages** | English *(fluent / confident leading technical discussions)*, Hindi, Bengali, Urdu |
+| **Tailored Resume PDF** | `/home/antigravity/Sohel_Islam_AppSec_DevSecOps_Resume.pdf` |
+| **Editable Resume HTML** | `/home/antigravity/Sohel_Islam_AppSec_DevSecOps_Resume.html` |
+| **Original Uploaded Resume** | `/home/antigravity/upload/a8437308-1fe5-435d-afe9-9e9fbe6c013b/Sohel_Islam_-_Updated_Resume.pdf` |
+
+---
+
+## 2. Target Job Criteria (Strict Rules)
+
+- **Daily Target:** **10+ jobs per day** (curated, verified, non-duplicate roles).
+- **Primary Tracks:** Application Security (`AppSec`), DevSecOps, Product Security.
+- **Secondary Tracks:** Cybersecurity Engineer, Cloud Security Engineer, SOC Analyst, Vulnerability Management / VAPT.
+- **Experience Level:** **Mid-to-Senior (3–7 years)** leveraging 5+ yrs IT & CBRE AppSec experience.
+- **Work Mode:** **Strictly 100% Remote only** (work from India). Flag any hybrid/onsite role clearly—do not silently include onsite-only jobs as remote.
+- **Target Regions:**
+  - UAE (Dubai, Abu Dhabi, Sharjah)
+  - Saudi Arabia (Riyadh, Jeddah)
+  - Wider GCC (Qatar, Bahrain, Kuwait, Oman)
+  - Other MENA / Arab countries (Egypt, Jordan, etc.)
+  - **Global remote roles hiring in India**
+- **Excluded Platforms:** **NEVER search or apply via LinkedIn.**
+- **Preferred Platforms:**
+  - `naukrigulf.com`
+  - `bayt.com`
+  - `naukri.com`
+  - `wellfound.com`
+  - `dailyremote.com`, `remoterocketship.com`, `indeed` (non-LinkedIn)
+  - Direct company ATS portals: `apply.workable.com`, `jobs.ashbyhq.com`, `boards.greenhouse.io`, `jobs.lever.co`, and company career pages (e.g., Help AG, CPX, Capital.com, CoverGo, qlub, BJAK).
+
+---
+
+## 3. Salary Rules (Convert & Adjust Dynamically)
+
+| Item | INR / Month | USD / Month *(at ~₹93.69/USD)* | Rule |
+|---|---|---|---|
+| **Current Gross Salary** | ₹1,14,000 | **`$1,217`** | Always convert using current mid-market INR→USD rate if asked in USD. |
+| **Baseline Expected Salary** | ₹3,00,000 | **`$3,202`** *(~₹36 LPA)* | Use when no salary range is published. |
+
+**Dynamic Budget Adjustment Rule:**
+- If a job publishes a **higher** budget/band (common for UAE/GCC and global remote AppSec roles), adjust the expected salary up to the **midpoint or upper-middle** of their published range instead of underselling.
+- If a job publishes a **lower** budget/band, flag the gap to the user and align near the **top** of their range.
+- Always note the exact number used (and exchange rate) when reporting back to the user.
+
+---
+
+## 4. Standard Form-Filling Defaults
+
+Use these exact values when filling public application forms:
+
+- **First Name / Last Name:** `Sohel` / `Islam`
+- **Full Name:** `Sohel Islam`
+- **Email:** `sohelislambackup@gmail.com`
+- **Phone:** `(+91) 9609436103` (Country code: `India (+91)`)
+- **City / State / Country:** `Hyderabad, Telangana, India`
+- **Nationality:** `Indian`
+- **Legally authorized to work in India without sponsorship?** `Yes`
+- **Need a work visa?** `No` *(for remote-from-India roles)*
+- **Notice Period:** `Immediate`
+- **Directly responsible for identifying/investigating/fixing app code vulnerabilities?** `Yes`
+- **Hands-on AppSec / DevSecOps experience:** `1–2 years`
+- **Spoken English:** Fluent / *"I can confidently lead technical discussions, explain security risks, and communicate recommendations in English."*
+- **Own Laptop/Desktop:** `Yes` — **`Dell Latitude 7480`** *(IMPORTANT: Confirm exact RAM, SSD, and OS version with Sohel before final submission if required by the form—do not guess unverified hardware specs.)*
+- **LinkedIn URL (only when ATS marks it required):** `https://www.linkedin.com/in/sohel-islam-7491341a3`
+
+---
+
+## 5. Navigation, Account Creation, OTPs & Environment Limits
+
+1. **Prioritize public ATS forms first** (`jobs.ashbyhq.com`, `apply.workable.com`, `boards.greenhouse.io`, `jobs.lever.co`)—these require **no account, password, or OTP**.
+2. **Account creation, passwords, OTPs & 2FA:**
+   - **NEVER ask the user to paste passwords or OTP codes in chat.**
+   - Remote browser environments cannot complete interactive user sign-in, 2FA/OTP takeover, or account creation safely on authenticated job portals (`naukri.com`, `naukrigulf.com`, `bayt.com`).
+   - When a portal requires login/account creation, direct the user to sign in in their own browser and provide a **ready-to-copy-paste application packet** (direct URL, tailored answers, salary, and resume path).
+3. **CAPTCHAs / Anti-Bot Gates:**
+   - **NEVER solve, click through, wait out, or bypass CAPTCHAs** or bot verification checks. Stop immediately and inform the user so they can submit manually.
+4. **File Uploads in Remote Sandbox:**
+   - If the remote browser sandbox blocks local PDF uploads, **do NOT try to bypass it**. Instead, deliver a clean **copy-paste application packet** with the exact resume file path (`/home/antigravity/Sohel_Islam_AppSec_DevSecOps_Resume.pdf`) and every form field pre-answered.
+5. **Email Outreach:**
+   - If the user wants outreach emails sent via Gmail and Gmail isn't connected, prompt them to connect the Gmail plugin first—otherwise provide ready-to-send email drafts.
+6. **Never fabricate submissions:**
+   - Only mark a job as **`Applied`** in `job application applied.md` when a confirmation page/message was actually received (or confirmed by Sohel). Otherwise mark it **`Prepared (Ready to Submit)`**.
+
+---
+
+## 6. Daily Execution & Reporting Workflow
+
+Every day when Sohel checks in (or triggers a daily run):
+
+0. **Git Sync — Fetch Before Starting:** Run `git fetch origin && git pull --rebase origin main` (or default branch) in **`https://github.com/IRISHREX/JOB_HUNT_AI.git`** so you always start with the latest `agent.md`, `job application applied.md`, `memory.md`, and resume files.
+1. **Deduplicate:** Read `/home/antigravity/job application applied.md` first so you never repeat previously tracked roles.
+2. **Search (Target 10+ fresh roles):** Find 10+ active, 100% remote cybersecurity roles (AppSec/DevSecOps first, then broader cybersecurity) across MENA/GCC, India, and global remote employers (**no LinkedIn**).
+3. **Prepare / Apply:**
+   - Attempt public ATS applications where allowed (no login wall, no CAPTCHA, upload supported).
+   - For portals requiring login, OTP, CAPTCHA, or blocked uploads, prepare complete copy-paste application packets + tailored cover letters/messages.
+4. **Log Results:** Append the day's entry to `/home/antigravity/job application applied.md` with:
+   - **Date**
+   - **Daily Count** (`Applied` vs `Prepared — Ready to Submit`)
+   - **One-liner per job:** `Company — Role | Region/Mode | Status | Link`
+5. **Update Memory (`memory.md`):** Append the date, task name, steps taken, questions asked, and how it was completed to `/home/antigravity/memory.md`. **STRICT LIMIT: 300 lines max** — delete the oldest entries before adding new ones if it would exceed 300 lines.
+6. **Git Sync — Commit & Push After Daily Run:** Once all job applications/packets and logs are done for the day, commit and push updated files (`agent.md`, `job application applied.md`, `memory.md`, resume HTML/PDF) to **`https://github.com/IRISHREX/JOB_HUNT_AI.git`**.
+7. **Inform the User:** Every daily reply must clearly state:
+   - Today's date
+   - How many applications were **actually submitted (`Applied`)**
+   - How many are **ready for one-click submission (`Prepared`)**
+   - A clean one-liner list of every company and role from today's batch
+   - Whether changes were pushed to `IRISHREX/JOB_HUNT_AI` (or any push/auth blocker)
+   - Any open questions or blockers (missing hardware specs, CAPTCHA, login/OTP needed)

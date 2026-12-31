@@ -1,0 +1,60 @@
+# Agent Memory Log — Sohel Islam Job Hunt
+
+> **STRICT RULE:** Keep this file **≤ 300 lines**. Whenever adding a new entry would exceed 300 lines, delete the **oldest** entries from the bottom first.  
+> **Required fields per entry:** Date • Task Name • Steps Taken • Questions Asked • How Completed / Status.
+
+---
+
+## 2026-12-31 — Session 1: Setup, Resume Build & Day 1 Job Hunt
+
+### Task 1: Resume Review & Initial UAE/MENA Cybersecurity Search
+- **Steps Taken:** Read uploaded PDF (`Sohel_Islam_-_Updated_Resume.pdf`, 4 pages). Identified core profile: 5+ yrs IT experience (CBRE L3 AppSec Engineer, Dell EMC Vault/ECS, IBM, Capgemini, JM Financial BlinkX.in), MCA (2025), B.Tech (2020), Hyderabad, India. Ran targeted web searches excluding LinkedIn across `naukrigulf.com`, `bayt.com`, `naukri.com`, `dailyremote.com`, `remoterocketship.com`, and direct company career pages. Built initial Day 1 tracker artifact (`uae_remote_cybersecurity_job_tracker.md`).
+- **Questions Asked:** None in Task 1.
+- **How Completed:** Delivered Day 1 tracker with 12+ links, resume gap check (noting CompTIA Security+ & Ethical Hacking were missing from the original PDF), and tailored cover letter template. Attempted to schedule daily 9:00 AM IST cron trigger via `create_trigger`, which failed due to an OAuth offline-grant precondition error; noted this honestly and offered the Gmail plugin card for email outreach.
+
+### Task 2: Clarifying Preferences & Refined 100% Remote Search
+- **Steps Taken:** Asked user 5 structured preference questions via `ask_question`. Ran refined web searches for strictly 100% remote Mid-to-Senior (3–7 yrs) AppSec / DevSecOps roles across UAE, KSA, GCC, MENA, and global remote employers hiring in India (no LinkedIn). Updated tracker artifact with 12 verified roles (**CoverGo**, **qlub**, **BJAK**, **Fintech Farm**, **Axiomatics**, **Bayt.com Cloud Native**, **SWS Smart Working**, **Astek**, **IISc**, **ERM Placement**, **Ashby**, **Anthropic via JobXDubai**).
+- **Questions Asked:**
+  1. Which cybersecurity tracks to prioritize? → **AppSec / DevSecOps**
+  2. Preferred work arrangement? → **Strictly 100% remote (work from India)**
+  3. Seniority level? → **Mid-to-Senior (3–7 yrs)**
+  4. Target regions? → **All (UAE, KSA, wider GCC, MENA, + global remote hiring in India)**
+  5. CompTIA Security+ status? → **Preparing / scheduling exam soon**
+- **How Completed:** Locked in preferences and updated `uae_remote_cybersecurity_job_tracker.md` with accurate `CompTIA Security+ (In Progress)` wording.
+
+### Task 3: Tailored AppSec / DevSecOps Resume PDF Build
+- **Steps Taken:** Checked available PDF tools (`google-chrome` available). Wrote ATS-friendly HTML resume (`/home/antigravity/Sohel_Islam_AppSec_DevSecOps_Resume.html`) highlighting CBRE AppSec, AI security checks, release-gate compliance, Vault/Achilles migrations, Dell ECS/Vault, BlinkX.in Spring Security, CompTIA Security+ *(In Progress)*, and Ethical Hacking coursework. Rendered to PDF via headless Chrome, visually inspected both pages, tightened header contact line to fit 1 line, and re-rendered (`/home/antigravity/Sohel_Islam_AppSec_DevSecOps_Resume.pdf`, 95 KB, 2 pages).
+- **Questions Asked:** None during build.
+- **How Completed:** Verified crisp 2-page selectable-text PDF and delivered link to user.
+
+### Task 4: Live Form Inspection & Application Attempt (CoverGo, qlub, BJAK)
+- **Steps Taken:**
+  1. Delegated browser subagent to inspect **CoverGo** (`https://apply.workable.com/covergo/j/2654B2D8AF/`): confirmed open, no login wall, no CAPTCHA, listed every required field/radio question, flagged `Costa Rica` / global remote tag.
+  2. Delegated browser subagent to inspect **qlub** (`https://jobs.ashbyhq.com/qlub/acca7830-c6b1-46e2-ac39-d9cae1adc885` — explicitly `Remote • Hyderabad, India`) and **BJAK** (`https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f` — `Remote • Global`): confirmed both open, no login wall, noted invisible reCAPTCHA on Ashby.
+  3. Looked up live INR→USD exchange rate (`1 USD ≈ ₹93.69`): converted ₹1,14,000 → `$1,217/mo` current, ₹3,00,000 → `$3,202/mo` expected.
+  4. Staged PDF in `browser_sandbox/uploads/` and dispatched browser subagent to submit **qlub** and **BJAK**. Subagent hit environment limit: remote browser sandbox cannot upload local PDF files (`browser_sandbox/uploads` unavailable inside sandbox).
+- **Questions Asked:**
+  - Requested current & expected monthly gross salary in USD, notice period, laptop specs (brand/model/RAM/SSD/OS), LinkedIn URL (required on qlub & CoverGo), hands-on AppSec years bucket, spoken English level, and nationality/visa status for BJAK.
+  - User replied: ₹1,14,000 current, ₹3,00,000 expected (adjust dynamically to employer budget), `Immediate` notice, `Dell Latitude 7480`, LinkedIn `https://www.linkedin.com/in/sohel-islam-7491341a3`, `1–2 years` hands-on AppSec, fluent/confident English.
+  - Informed user clearly that password/OTP account creation cannot be done in chat (never share passwords/OTPs).
+- **How Completed:** Did not bypass sandbox upload limit. Delivered complete, copy-paste-ready application packets for **qlub**, **BJAK**, and **CoverGo** with exact USD salaries and tailored hiring-team message, plus note to verify Dell Latitude 7480 RAM/SSD/OS before submitting CoverGo.
+
+### Task 5: Persistent Rules, Application Log & Memory Setup
+- **Steps Taken:** Created `/home/antigravity/agent.md` (full operating playbook), `/home/antigravity/job application applied.md` (Day 1 log: `Applied: 0`, `Prepared: 12`), and `/home/antigravity/memory.md` (this file, capped at 300 lines). Updated `agent.md` to enforce updating `memory.md` after every session.
+- **Questions Asked:** None.
+- **How Completed:** All 3 persistent workspace markdown files created and synced. Current line count of `memory.md` is well under the 300-line cap.
+
+### Task 6: GitHub Repository Sync Rule (`IRISHREX/JOB_HUNT_AI`)
+- **Steps Taken:** Updated `/home/antigravity/agent.md` to require fetching/pulling from `https://github.com/IRISHREX/JOB_HUNT_AI.git` **before starting** each day's job hunt and committing/pushing all updated files **after** daily applications are done. Checked connected plugins — GitHub is not connected yet.
+- **Questions Asked:** Requested user to connect the GitHub plugin via plugin card before pushing.
+- **How Completed:** Rules added to `agent.md` and logged here. Waiting for GitHub plugin connection to clone/sync/push `agent.md`, `job application applied.md`, `memory.md`, and tailored resume files to `IRISHREX/JOB_HUNT_AI`.
+
+### Task 7: Email Update & Local Chrome / Tools Clarification
+- **Steps Taken:** Updated email from `soheljavadeveloper@gmail.com` to **`sohelislambackup@gmail.com`** in `Sohel_Islam_AppSec_DevSecOps_Resume.html`, re-rendered `Sohel_Islam_AppSec_DevSecOps_Resume.pdf`, and updated `agent.md` + `uae_remote_cybersecurity_job_tracker.md`.
+- **Questions Asked:** None.
+- **How Completed:** PDF regenerated and all docs synced to `sohelislambackup@gmail.com`. Explained clearly that this remote cloud VM cannot attach to a user's local Chrome DevTools port (and never expose debugging ports publicly), and listed the exact plugins/tools needed (`GitHub` + `Gmail` here, or local Antigravity + Playwright/Chrome DevTools MCP on `127.0.0.1:9222` on user's own PC).
+
+### Task 8: GitHub Connect, Project Setup & Push (`IRISHREX/JOB_HUNT_AI`)
+- **Steps Taken:** User connected GitHub (`IRISHREX`), confirmed `IRISHREX/JOB_HUNT_AI` exists (private, empty). Initial push returned `403` because conversation was not inside a project. Created project `JOB_HUNT_AI`, moved conversation into it, attached `IRISHREX/JOB_HUNT_AI`, synced all 5 files (`agent.md`, `job application applied.md`, `memory.md`, `Sohel_Islam_AppSec_DevSecOps_Resume.html`, `Sohel_Islam_AppSec_DevSecOps_Resume.pdf`), and pushed branch `main` to `origin`.
+- **Questions Asked:** Asked permission to create project `JOB_HUNT_AI` and attach repo. User replied `yes`.
+- **How Completed:** Project created, repo attached, attempting push to `origin main`.
