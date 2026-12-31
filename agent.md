@@ -90,10 +90,10 @@ Use these exact values when filling public application forms:
 ## 5. Navigation, Account Creation, OTPs & Environment Limits
 
 1. **Prioritize public ATS forms first** (`jobs.ashbyhq.com`, `apply.workable.com`, `boards.greenhouse.io`, `jobs.lever.co`)—these require **no account, password, or OTP**.
-2. **Account creation, passwords, OTPs & 2FA:**
+2. **Account creation, passwords, OTPs & 2FA (Open-in-Browser Handoff Rule):**
    - **NEVER ask the user to paste passwords or OTP codes in chat.**
-   - Remote browser environments cannot complete interactive user sign-in, 2FA/OTP takeover, or account creation safely on authenticated job portals (`naukri.com`, `naukrigulf.com`, `bayt.com`).
-   - When a portal requires login/account creation, direct the user to sign in in their own browser and provide a **ready-to-copy-paste application packet** (direct URL, tailored answers, salary, and resume path).
+   - **On local Windows Chrome:** Whenever a job portal requires login/account creation (`naukri.com`, `naukrigulf.com`, `bayt.com`, `wellfound.com`, `foundit.in`, `jobgether.com`, etc.), **open each login page in a separate tab in the user's local Chrome browser** and pause for the user to complete sign-in themselves. **Once the user confirms they are logged in, immediately proceed to the next step** (filling the application, uploading the tailored resume PDF, and submitting/reporting confirmation).
+   - **In remote browser environments** (without access to the user's local Chrome), direct the user to sign in in their own browser and provide a **ready-to-copy-paste application packet** (direct URL, tailored answers, salary, and resume path).
 3. **CAPTCHAs / Anti-Bot Gates:**
    - **NEVER solve, click through, wait out, or bypass CAPTCHAs** or bot verification checks. Stop immediately and inform the user so they can submit manually.
 4. **File Uploads in Remote Sandbox:**
