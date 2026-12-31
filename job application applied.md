@@ -7,11 +7,11 @@
 ---
 
 ## 2026-12-31 (Day 1 — Local Chrome Execution)
-- **Applied (Confirmed Submitted — `FormSubmitSuccess` / `Success` page):** **10**
+- **Applied (Confirmed Submitted — `FormSubmitSuccess` / `Success` / Naukri `Applied`):** **11**
 - **Submitted (Needs Work-Auth Verification):** **1** (*CoverGo — script mistakenly clicked `NO` on work-authorization radio; recommend replying/following up to clarify `YES`*)
-- **Prepared (Tracked Links for Follow-Up):** **9**
+- **In Progress (User Action Needed in `JobHuntProfile` Chrome):** **3** (*Axiomatics BambooHR pre-filled, Bayt Google OAuth consent, Foundit/Wellfound onboarding*)
 
-### Confirmed Submitted (`Applied`) — 10 Roles
+### Confirmed Submitted (`Applied`) — 11 Roles
 1. **BJAK** — Application Security Engineer AppSec | Remote (Global) | `Applied` *(no visa needed)* | https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f/application
 2. **qlub** — Cybersecurity Engineer | Remote (Bengaluru / Hyderabad / Pune, India) | `Applied` *(salary `$3,202/mo USD`)* | https://jobs.ashbyhq.com/qlub/acca7830-c6b1-46e2-ac39-d9cae1adc885/application
 3. **BJAK** — DevSecOps Engineer | Remote (Global) | `Applied` *(no visa needed)* | https://jobs.ashbyhq.com/bjakcareer/543e1620-c9d5-453b-8103-2ddc17e93bc7/application
@@ -22,6 +22,7 @@
 8. **Roboflow** — Security Engineer | Remote (NY/SF or Remote) | `Applied` | https://jobs.ashbyhq.com/roboflow/b901822f-46c5-4d03-8e6e-bba36bd1e11f/application
 9. **Wynd Labs (Grass)** — Security Engineer | Remote (Global) | `Applied` | https://jobs.ashbyhq.com/wynd-labs/7a7e2597-0457-4889-ac63-a645f9be44b4/application
 10. **BJAK** — Security Architect | Remote (Global) | `Applied` *(no visa needed)* | https://jobs.ashbyhq.com/bjakcareer/709d9e9c-cc09-4f6f-9339-05a288bf5794/application
+11. **ERM Placement Services** — Application & API Security Engineer (DevSecOps & WAAP) | Kolkata, India (confirm remote) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-application-api-security-engineer-devsecops-waap-erm-placement-services-p-ltd-kolkata-3-to-8-years-231226927008
 
 ### Submitted — Needs Follow-Up Note
 11. **CoverGo** — Application Security Engineer | Remote (Global / Costa Rica tag) | `Submitted — Verify Work-Auth` *(current `$1,217/mo`, expected `$3,202/mo`, notice `Immediate`, `Dell Latitude 7480 / 16 GB RAM / 512 GB SSD / Windows 11`; NOTE: script clicked `NO` instead of `YES` on work-auth question before finishing — clarify `YES` if contacted, or resubmit manually if no confirmation email arrives)* | https://apply.workable.com/covergo/j/2654B2D8AF/apply/
