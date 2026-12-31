@@ -7,11 +7,11 @@
 ---
 
 ## 2026-12-31 (Day 1 — Local Chrome Execution)
-- **Applied (Confirmed Submitted — `FormSubmitSuccess` / `Success` / Naukri / BambooHR / Duncan & Ross):** **13**
+- **Applied (Confirmed Submitted — `FormSubmitSuccess` / `Success` / Naukri / BambooHR / Duncan & Ross / Lever):** **15**
 - **Submitted (Needs Work-Auth Verification):** **1** (*CoverGo — script mistakenly clicked `NO` on work-authorization radio; recommend replying/following up to clarify `YES`*)
-- **In Progress (Onboarding Incomplete):** **2** (*Wellfound IISc — 13-step profile; Foundit Astek — 19% onboarding*)
+- **Tracked (Not Applied):** **2 NTT DATA links** (`R-149966` Kolkata, `R-147343` Mumbai) + **Techno Vista Dynamics** (`Bayt CV incomplete`) • *Wellfound ignored per Sohel*
 
-### Confirmed Submitted (`Applied`) — 13 Roles
+### Confirmed Submitted (`Applied`) — 15 Roles
 1. **BJAK** — Application Security Engineer AppSec | Remote (Global) | `Applied` *(no visa needed)* | https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f/application
 2. **qlub** — Cybersecurity Engineer | Remote (Bengaluru / Hyderabad / Pune, India) | `Applied` *(salary `$3,202/mo USD`)* | https://jobs.ashbyhq.com/qlub/acca7830-c6b1-46e2-ac39-d9cae1adc885/application
 3. **BJAK** — DevSecOps Engineer | Remote (Global) | `Applied` *(no visa needed)* | https://jobs.ashbyhq.com/bjakcareer/543e1620-c9d5-453b-8103-2ddc17e93bc7/application
@@ -25,6 +25,8 @@
 11. **ERM Placement Services** — Application & API Security Engineer (DevSecOps & WAAP) | Kolkata, India (confirm remote) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-application-api-security-engineer-devsecops-waap-erm-placement-services-p-ltd-kolkata-3-to-8-years-231226927008
 12. **Duncan & Ross** — Security Engineer – Cloud Native (Run & Maintain) | Remote (UAE, 24-mo contract) | `Applied` *(careers-page.com confirmed via Bayt)* | https://www.careers-page.com/duncan-ross-management-consultancies/job/4R79Y645/apply
 13. **Axiomatics** — DevSecOps / Application Security Engineer | Remote (Greece / EMEA) | `Applied` *(BambooHR confirmed via Jobgether)* | https://axiomatics.bamboohr.com/careers/68
+14. **Insider One** — Senior Security Engineer – Blue Team (Remote) | Remote (Turkiye / Global) | `Applied` *(Lever `/thanks` confirmed via Bayt)* | https://jobs.lever.co/insiderone/5a1e08c1-1cb5-4deb-8acc-1808f68eb83d/apply
+15. **Insider One** — Information Security Engineer (Remote) | Remote (Turkiye / Global) | `Applied` *(Lever `/thanks` confirmed via Bayt; ISO 27001: No, GDPR/KVKK: No, English: Yes)* | https://jobs.lever.co/insiderone/48999122-ba47-4d41-9934-647b826cafa4/apply
 
 ### Submitted — Needs Follow-Up Note
 11. **CoverGo** — Application Security Engineer | Remote (Global / Costa Rica tag) | `Submitted — Verify Work-Auth` *(current `$1,217/mo`, expected `$3,202/mo`, notice `Immediate`, `Dell Latitude 7480 / 16 GB RAM / 512 GB SSD / Windows 11`; NOTE: script clicked `NO` instead of `YES` on work-auth question before finishing — clarify `YES` if contacted, or resubmit manually if no confirmation email arrives)* | https://apply.workable.com/covergo/j/2654B2D8AF/apply/
