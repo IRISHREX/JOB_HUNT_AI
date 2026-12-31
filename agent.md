@@ -74,7 +74,9 @@ Use these exact values when filling public application forms:
 - **Full Name:** `Sohel Islam`
 - **Email:** `sohelislambackup@gmail.com`
 - **Phone:** `(+91) 9609436103` (Country code: `India (+91)`)
-- **City / State / Country:** `Hyderabad, Telangana, India`
+- **City / State / Country:** `Dhulian, Murshidabad, West Bengal, India` *(PIN: `742202`)* *(work/job-search timezone: IST, UTC+5:30)*
+- **Age / Marital Status:** `29` • `Married`
+- **Languages:** `English` *(fluent / confident leading technical discussions)*, `Hindi`, `Bengali`
 - **Nationality:** `Indian`
 - **Legally authorized to work in India without sponsorship?** `Yes`
 - **Need a work visa?** `No` *(for remote-from-India roles)*
