@@ -82,7 +82,7 @@ Use these exact values when filling public application forms:
 - **Directly responsible for identifying/investigating/fixing app code vulnerabilities?** `Yes`
 - **Hands-on AppSec / DevSecOps experience:** `1–2 years`
 - **Spoken English:** Fluent / *"I can confidently lead technical discussions, explain security risks, and communicate recommendations in English."*
-- **Own Laptop/Desktop:** `Yes` — **`Dell Latitude 7480`** *(IMPORTANT: Confirm exact RAM, SSD, and OS version with Sohel before final submission if required by the form—do not guess unverified hardware specs.)*
+- **Own Laptop/Desktop:** `Yes` — **`Dell Latitude 7480`** (`16 GB RAM`, `512 GB SSD`, `Windows 11`)
 - **LinkedIn URL (only when ATS marks it required):** `https://www.linkedin.com/in/sohel-islam-7491341a3`
 
 ---

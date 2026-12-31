@@ -58,3 +58,19 @@
 - **Steps Taken:** User connected GitHub (`IRISHREX`), confirmed `IRISHREX/JOB_HUNT_AI` exists (private, empty). Initial push returned `403` because conversation was not inside a project. Created project `JOB_HUNT_AI`, moved conversation into it, attached `IRISHREX/JOB_HUNT_AI`, synced all 5 files (`agent.md`, `job application applied.md`, `memory.md`, `Sohel_Islam_AppSec_DevSecOps_Resume.html`, `Sohel_Islam_AppSec_DevSecOps_Resume.pdf`), and pushed branch `main` to `origin`.
 - **Questions Asked:** Asked permission to create project `JOB_HUNT_AI` and attach repo. User replied `yes`.
 - **How Completed:** Project created, repo attached, attempting push to `origin main`.
+
+---
+
+## 2026-12-31 — Session 2: Local Windows Chrome Execution (10 Confirmed Applications)
+
+### Task 9: Pull Repo, Update Laptop Specs & Submit 10 Confirmed Remote Applications
+- **Steps Taken:**
+  1. Cloned `https://github.com/IRISHREX/JOB_HUNT_AI.git` into `c:\project\JOB_HUNT_AI` and read `agent.md`, `job application applied.md`, and `memory.md`.
+  2. Verified local Chrome (`C:\Program Files\Google\Chrome\Application\chrome.exe`) and Node.js. User installed the **Chrome DevTools** plugin; its MCP tool permissions were not yet active in-session, so installed `playwright-core` in conversation scratch dir and drove visible local Chrome directly to upload `Sohel_Islam_AppSec_DevSecOps_Resume.pdf` and submit forms.
+  3. Saved user-confirmed laptop specs (`16 GB RAM`, `512 GB SSD`, `Windows 11`) into `agent.md`.
+  4. Submitted **10 confirmed `FormSubmitSuccess` applications**: **BJAK** (AppSec, DevSecOps, Cloud Infra Security, AI Security, Data Privacy Security, Security Architect), **qlub** (Cybersecurity Engineer, `$3,202/mo USD`), **Outmarket AI** (Security Engineer — Remote India), **Roboflow** (Security Engineer — Remote), and **Wynd Labs / Grass** (Security Engineer — Remote).
+  5. Submitted **CoverGo** on Workable (button showed `Submitting...` when script screenshot ran); transparently flagged that a keyword-matching bug clicked `NO` instead of `YES` on the work-authorization radio (`QA_12927946`) and duplicated the address field.
+  6. Skipped **Allium** (requires U.S. work eligibility), **Baseten** (Hybrid), **Gainsight / Commure / Juniper Square** (Hybrid/On-site or Americas-only), and expired Workable links.
+  7. Updated `agent.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
+- **Questions Asked:** Asked user to install **Chrome DevTools** plugin and confirm **Dell Latitude 7480** RAM/SSD/OS specs. User installed plugin and replied `16 GB RAM`, `512 GB SSD`, `Windows 11`.
+- **How Completed:** **10 confirmed `Applied`** (`FormSubmitSuccess`), **1 submitted needing follow-up verification** (`CoverGo`), **9 additional tracked roles** preserved in `job application applied.md`. `memory.md` remains well under the 300-line limit.
