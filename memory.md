@@ -15,9 +15,10 @@
   4. Submitted **10 confirmed `FormSubmitSuccess` applications** via local Chrome (`playwright-core`): **Immersive Labs** (Cyber Security Consultant KSA Remote, Solutions Architect KSA Remote), **Sophos** (Security Solutions Engineer KSA Remote, Senior Identity Engineer India Remote, DFIR Intake & Triage Engineer India Remote), **Horizon3.ai** (Senior Sales Engineer META KSA Remote), **Echelon** (Head of Reliability/Trust/Security Riyadh — Hybrid flagged), **Analog** (DevSecOps Engineer Abu Dhabi — On-site flagged), **Cohere** (FDE Infra Dubai/Riyadh — Hybrid flagged; honestly answered `ME: No`, `Visa: Yes`, `Arabic: No`), and **qlub Dubai HQ** (Security Compliance Engineer India, `$3,202/mo USD`).
   5. Tracked 3 additional MENA Greenhouse links (**Black Duck Software UAE**, **Jensen Hughes Dubai/Riyadh**, **Capco Riyadh**).
   6. Updated `agent.md` with user feedback: **Arabic = Learning / Basic**, **Exclude all Sales-related roles** (no Sales Engineer / AE / Pre-sales), **stronger hands-on resume alignment** (AppSec, DevSecOps, Vault, Spring Security, AWS, Splunk, GitLab CI/CD), and always search `naukri.com`, `bayt.com`, and `naukrigulf.com` alongside public ATS portals.
-  7. Updated `agent.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
+  7. Searched `naukri.com`, `bayt.com`, and `naukrigulf.com` via signed-in `JobHuntProfile` Chrome (`127.0.0.1:9222`) filtering out all sales roles. Confirmed **#11 Recruito — DevSecOps Engineer (Remote, 22.5–30 LPA)** on Naukri! Opened screening chatbot tabs for **Network Intelligence India**, **Veripark**, and **Cogniblaze Digital**. Flagged 6 external-site Naukri listings + Naukrigulf **Capital.com (Dubai)**, **Dicetek (Abu Dhabi)**, and **Deepsource (Riyadh)**.
+  8. Updated `agent.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
 - **Questions Asked:** None needed.
-- **How Completed:** **10 confirmed `Applied`** on Day 2 (**25 total across Day 1 + Day 2**). `memory.md` remains well under the 300-line limit.
+- **How Completed:** **11 confirmed `Applied`** on Day 2 (**26 total across Day 1 + Day 2**). `memory.md` remains well under the 300-line limit.
 
 ---
 
