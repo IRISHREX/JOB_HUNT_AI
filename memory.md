@@ -17,7 +17,8 @@
   6. Updated `agent.md` with user feedback: **Arabic = Learning / Basic**, **Exclude all Sales-related roles** (no Sales Engineer / AE / Pre-sales), **stronger hands-on resume alignment** (AppSec, DevSecOps, Vault, Spring Security, AWS, Splunk, GitLab CI/CD), and always search `naukri.com`, `bayt.com`, and `naukrigulf.com` alongside public ATS portals.
   7. Searched `naukri.com`, `bayt.com`, and `naukrigulf.com` via signed-in `JobHuntProfile` Chrome (`127.0.0.1:9222`) filtering out all sales roles. Confirmed **#11 Recruito — DevSecOps Engineer (Remote, 22.5–30 LPA)** on Naukri! Opened screening chatbot tabs for **Network Intelligence India**, **Veripark**, and **Cogniblaze Digital**. Flagged 6 external-site Naukri listings + Naukrigulf **Capital.com (Dubai)**, **Dicetek (Abu Dhabi)**, and **Deepsource (Riyadh)**.
   8. User enabled following external company-site redirects; saved rule to `agent.md`. Followed all 6 Naukri external redirects and submitted **#12 Delta Exchange — Senior Cloud Security Engineer (Remote India)** and **#13 AJAIA — Cloud Security & DevOps Engineer (Remote India)** on Workable (`?success` confirmed).
-  9. Updated `agent.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
+  9. Updated `agent.md` Section 6 to explicitly mandate searching **`bayt.com`**, **`naukrigulf.com`**, and **`naukri.com`** AND following `"Apply on company site"` external redirects every single daily run.
+  10. Updated `agent.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
 - **Questions Asked:** None needed.
 - **How Completed:** **13 confirmed `Applied`** on Day 2 (**28 total across Day 1 + Day 2**). `memory.md` remains well under the 300-line limit.
 

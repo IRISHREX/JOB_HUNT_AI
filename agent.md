@@ -120,10 +120,11 @@ Every day when Sohel checks in (or triggers a daily run):
 
 0. **Git Sync — Fetch Before Starting:** Run `git fetch origin && git pull --rebase origin main` (or default branch) in **`https://github.com/IRISHREX/JOB_HUNT_AI.git`** so you always start with the latest `agent.md`, `job application applied.md`, `memory.md`, and resume files.
 1. **Deduplicate:** Read `/home/antigravity/job application applied.md` first so you never repeat previously tracked roles.
-2. **Search (Target 10+ fresh roles):** Find 10+ active, 100% remote cybersecurity roles (AppSec/DevSecOps first, then broader cybersecurity) across MENA/GCC, India, and global remote employers (**no LinkedIn**).
-3. **Prepare / Apply:**
-   - Attempt public ATS applications where allowed (no login wall, no CAPTCHA, upload supported).
-   - For portals requiring login, OTP, CAPTCHA, or blocked uploads, prepare complete copy-paste application packets + tailored cover letters/messages.
+2. **Search (Target 10+ fresh roles — ALWAYS check Bayt, Naukrigulf & Naukri):** Always search **`bayt.com`**, **`naukrigulf.com`**, and **`naukri.com`** every run alongside direct public ATS portals (`jobs.ashbyhq.com`, `apply.workable.com`, `boards.greenhouse.io`, `jobs.lever.co`). Find 10+ active, 100% remote, **non-sales**, hands-on resume-aligned cybersecurity roles (AppSec/DevSecOps/Cloud Security first) across UAE/Dubai/Riyadh/GCC/MENA and India (**no LinkedIn**; ignore Wellfound unless requested).
+3. **Prepare / Apply (Follow Site Redirects):**
+   - Always follow **`"Apply on company site"` external redirects** from `bayt.com`, `naukrigulf.com`, and `naukri.com` and apply directly on the employer's ATS whenever open (no login wall, no CAPTCHA, upload supported).
+   - If a portal requires login, open it in a separate tab inside `JobHuntProfile` Chrome (`127.0.0.1:9222`) and pause for Sohel to sign in, then continue immediately.
+   - For CAPTCHAs / anti-bot gates or missing personal answers, stop and hand off cleanly to Sohel (never bypass CAPTCHAs or fabricate answers).
 4. **Log Results:** Append the day's entry to `/home/antigravity/job application applied.md` with:
    - **Date**
    - **Daily Count** (`Applied` vs `Prepared — Ready to Submit`)
