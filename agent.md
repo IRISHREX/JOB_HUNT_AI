@@ -41,11 +41,13 @@
   - Wider GCC (Qatar, Bahrain, Kuwait, Oman)
   - Other MENA / Arab countries (Egypt, Jordan, etc.)
   - **Global remote roles hiring in India**
+- **Excluded Roles:** **NO Sales-related jobs** (no Sales Engineer, Account Executive, Pre-sales, BDR, GTM, Marketing, or Customer Success sales quotas).
+- **Resume Alignment Rule:** Prioritize roles strongly aligned to Sohel's actual hands-on stack: **AppSec, DevSecOps, Product Security, Cloud Security, Vulnerability Remediation, Release-Gate Compliance, AI Security Checks, HashiCorp Vault / Achilles migrations, Spring Security, AWS (`EC2`, `IAM`, `S3`, `ECS`), Splunk, GitLab CI/CD, Java / Spring Boot / Node.js / Python**.
 - **Excluded Platforms:** **NEVER search or apply via LinkedIn.**
-- **Preferred Platforms:**
-  - `naukrigulf.com`
-  - `bayt.com`
+- **Preferred Platforms (always search these each run):**
   - `naukri.com`
+  - `bayt.com`
+  - `naukrigulf.com`
   - `wellfound.com`
   - `dailyremote.com`, `remoterocketship.com`, `indeed` (non-LinkedIn)
   - Direct company ATS portals: `apply.workable.com`, `jobs.ashbyhq.com`, `boards.greenhouse.io`, `jobs.lever.co`, and company career pages (e.g., Help AG, CPX, Capital.com, CoverGo, qlub, BJAK).
@@ -76,7 +78,7 @@ Use these exact values when filling public application forms:
 - **Phone:** `(+91) 9609436103` (Country code: `India (+91)`)
 - **City / State / Country:** `Dhulian, Murshidabad, West Bengal, India` *(PIN: `742202`)* *(work/job-search timezone: IST, UTC+5:30)*
 - **Age / Marital Status:** `29` • `Married`
-- **Languages:** `English` *(fluent / confident leading technical discussions)*, `Hindi`, `Bengali`
+- **Languages:** `English` *(fluent / confident leading technical discussions)*, `Hindi`, `Bengali`, `Arabic` *(Learning / Basic — never claim fluent or native)*
 - **Nationality:** `Indian`
 - **Legally authorized to work in India without sponsorship?** `Yes`
 - **Need a work visa?** `No` *(for remote-from-India roles)*
