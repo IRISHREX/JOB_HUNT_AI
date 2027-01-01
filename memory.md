@@ -5,6 +5,21 @@
 
 ---
 
+## 2027-01-01 — Session 3: Day 2 Arab / Dubai / UAE / Riyadh Focus (10 Confirmed Applications)
+
+### Task 10: Git Sync, Chrome Launch Rule & 10 Fresh MENA Applications
+- **Steps Taken:**
+  1. Fetched & rebased `IRISHREX/JOB_HUNT_AI` (`main`, already up to date).
+  2. Added user's permanent Chrome CDP launch command (`--remote-debugging-port=9222 --remote-debugging-address=127.0.0.1 --user-data-dir="$env:LOCALAPPDATA\Google\Chrome\JobHuntProfile"`) to `agent.md` Section 5.
+  3. Searched fresh Dubai / UAE / Abu Dhabi / Riyadh / Saudi Arabia / GCC roles on Ashby, Greenhouse, Workable, and Pinpoint (no LinkedIn, deduplicated against Day 1).
+  4. Submitted **10 confirmed `FormSubmitSuccess` applications** via local Chrome (`playwright-core`): **Immersive Labs** (Cyber Security Consultant KSA Remote, Solutions Architect KSA Remote), **Sophos** (Security Solutions Engineer KSA Remote, Senior Identity Engineer India Remote, DFIR Intake & Triage Engineer India Remote), **Horizon3.ai** (Senior Sales Engineer META KSA Remote), **Echelon** (Head of Reliability/Trust/Security Riyadh — Hybrid flagged), **Analog** (DevSecOps Engineer Abu Dhabi — On-site flagged), **Cohere** (FDE Infra Dubai/Riyadh — Hybrid flagged; honestly answered `ME: No`, `Visa: Yes`, `Arabic: No`), and **qlub Dubai HQ** (Security Compliance Engineer India, `$3,202/mo USD`).
+  5. Tracked 3 additional MENA Greenhouse links (**Black Duck Software UAE**, **Jensen Hughes Dubai/Riyadh**, **Capco Riyadh**).
+  6. Updated `agent.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
+- **Questions Asked:** None needed.
+- **How Completed:** **10 confirmed `Applied`** on Day 2 (**25 total across Day 1 + Day 2**). `memory.md` remains well under the 300-line limit.
+
+---
+
 ## 2026-12-31 — Session 1: Setup, Resume Build & Day 1 Job Hunt
 
 ### Task 1: Resume Review & Initial UAE/MENA Cybersecurity Search

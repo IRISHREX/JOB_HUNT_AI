@@ -6,6 +6,31 @@
 
 ---
 
+---
+
+## 2027-01-01 (Day 2 — Arab / Dubai / UAE / Riyadh Focus)
+- **Applied (Confirmed Submitted — `FormSubmitSuccess`):** **10** *(8 Arab/Dubai/UAE/Riyadh/Saudi Arabia + 2 Remote India security)*
+- **Additional Verified MENA Greenhouse Links (Prepared / Not Submitted):** **3** (*Black Duck Software UAE, Jensen Hughes Dubai/Riyadh, Capco Riyadh*)
+
+### Confirmed Submitted (`Applied`) — 10 Roles
+1. **Immersive Labs** — Senior Cyber Security Consultant | Saudi Arabia (Remote) | `Applied` | https://jobs.ashbyhq.com/immersivelabs/c3bb9eaf-ca1e-4f05-b66c-b194521efc64/application
+2. **Immersive Labs** — Senior Solutions Architect | Saudi Arabia (Remote) | `Applied` *(right to work w/o sponsorship: No)* | https://jobs.ashbyhq.com/immersivelabs/632c66c8-201f-4c9b-a3df-54a33764169d/application
+3. **Sophos** — Security Solutions Engineer | Saudi Arabia (Remote, Contract) | `Applied` *(prev Sophos: No, work auth KSA: No)* | https://jobs.ashbyhq.com/sophos/5d7e6bd5-2244-4ca2-ab86-9fc26fbe7c99/application
+4. **Horizon3.ai** — Senior Sales Engineer, META | Saudi Arabia (Remote) | `Applied` *(honest Sales Eng exp: No; remote India / KSA visa noted)* | https://jobs.ashbyhq.com/horizon3ai/f57d1764-198f-4276-a729-57800d958819/application
+5. **Echelon** — Head of Reliability, Trust & Security | Riyadh, Saudi Arabia (Hybrid — flagged) | `Applied` *(5–10 yrs)* | https://jobs.ashbyhq.com/echeloncareers/78dfbcff-f0d9-4c26-a1c5-64a2b480229e/application
+6. **Analog** — DevSecOps Engineer | Abu Dhabi, UAE (On-site — flagged) | `Applied` | https://jobs.ashbyhq.com/analog/b5f45f29-fcc6-485c-b3c1-11666bf4d916/application
+7. **Cohere** — Forward Deployed Engineer, Infrastructure Specialist | Dubai / Riyadh / UAE / KSA (Hybrid — flagged) | `Applied` *(in ME: No, visa: Yes, Arabic: No)* | https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af/application
+8. **qlub (Dubai HQ fintech)** — Security Compliance Engineer | Bengaluru / Hyderabad / Pune, India | `Applied` *(salary `$3,202/mo USD`)* | https://jobs.ashbyhq.com/qlub/ef0d54b1-a5fa-43eb-8507-afd7ac70429c/application
+9. **Sophos** — Senior Identity Engineer | India (Remote) | `Applied` *(prev Sophos: No, work auth India: Yes)* | https://jobs.ashbyhq.com/sophos/f34c05ba-361c-4096-9982-1541ac8b4ed1/application
+10. **Sophos** — DFIR Intake & Triage Engineer | India (Remote) | `Applied` *(prev Sophos: No, work auth India: Yes)* | https://jobs.ashbyhq.com/sophos/2ad69569-da32-4018-8d8e-ceb30a73c698/application
+
+### Additional Verified MENA Greenhouse Links (`Prepared`)
+11. **Black Duck Software** — Technical Success Manager (AppSec/SAST/DAST/SCA) | UAE (Dubai / Abu Dhabi) | `Prepared` | https://job-boards.greenhouse.io/blackduck/jobs/5478523008
+12. **Jensen Hughes** — Senior Security Consultant – STRA | Dubai, UAE / Riyadh, Saudi Arabia | `Prepared` | https://job-boards.greenhouse.io/jensenhughes/jobs/5495422008
+13. **Capco** — Data Privacy & Security – Senior Manager | Riyadh, Saudi Arabia | `Prepared` | https://job-boards.greenhouse.io/capco/jobs/8354964
+
+---
+
 ## 2026-12-31 (Day 1 — Local Chrome Execution)
 - **Applied (Confirmed Submitted — `FormSubmitSuccess` / `Success` / Naukri / BambooHR / Duncan & Ross / Lever):** **15**
 - **Submitted (Needs Work-Auth Verification):** **1** (*CoverGo — script mistakenly clicked `NO` on work-authorization radio; recommend replying/following up to clarify `YES`*)
