@@ -43,6 +43,7 @@
   - **Global remote roles hiring in India**
 - **Excluded Roles:** **NO Sales-related jobs** (no Sales Engineer, Account Executive, Pre-sales, BDR, GTM, Marketing, or Customer Success sales quotas).
 - **Resume Alignment Rule:** Prioritize roles strongly aligned to Sohel's actual hands-on stack: **AppSec, DevSecOps, Product Security, Cloud Security, Vulnerability Remediation, Release-Gate Compliance, AI Security Checks, HashiCorp Vault / Achilles migrations, Spring Security, AWS (`EC2`, `IAM`, `S3`, `ECS`), Splunk, GitLab CI/CD, Java / Spring Boot / Node.js / Python**.
+- **External Company-Site Redirects:** **Allowed** — follow `"Apply on company site"` redirects from `naukri.com`, `bayt.com`, and `naukrigulf.com` and apply directly on the employer's ATS whenever open (no CAPTCHA bypass / no password sharing).
 - **Excluded Platforms:** **NEVER search or apply via LinkedIn.**
 - **Preferred Platforms (always search these each run):**
   - `naukri.com`

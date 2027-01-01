@@ -9,11 +9,11 @@
 ---
 
 ## 2027-01-01 (Day 2 — Arab / Dubai / UAE / Riyadh Focus)
-- **Applied (Confirmed Submitted — `FormSubmitSuccess` / Naukri):** **11** *(8 Arab/Dubai/UAE/Riyadh/Saudi Arabia + 3 Remote India security)*
+- **Applied (Confirmed Submitted — `FormSubmitSuccess` / Naukri / Workable `?success`):** **13** *(8 Arab/Dubai/UAE/Riyadh/Saudi Arabia + 5 Remote India security)*
 - **In Progress (Naukri Screening Chatbot Open):** **3** (*Network Intelligence India, Veripark, Cogniblaze Digital*)
-- **Additional Verified MENA / Remote Links (`Prepared`):** **9** (*Black Duck UAE, Jensen Hughes Dubai/Riyadh, Capco Riyadh, + 6 Naukri external-site roles + Naukrigulf Capital.com/Dicetek/Deepsource*)
+- **Additional Verified MENA / Remote Links (`Prepared`):** **7** (*Black Duck UAE, Jensen Hughes Dubai/Riyadh, Capco Riyadh, + Global Business Ser 4u / Enqos / Zippyops / Dievas + Naukrigulf Capital.com / Dicetek / Deepsource*)
 
-### Confirmed Submitted (`Applied`) — 11 Roles
+### Confirmed Submitted (`Applied`) — 13 Roles
 1. **Immersive Labs** — Senior Cyber Security Consultant | Saudi Arabia (Remote) | `Applied` | https://jobs.ashbyhq.com/immersivelabs/c3bb9eaf-ca1e-4f05-b66c-b194521efc64/application
 2. **Immersive Labs** — Senior Solutions Architect | Saudi Arabia (Remote) | `Applied` *(right to work w/o sponsorship: No)* | https://jobs.ashbyhq.com/immersivelabs/632c66c8-201f-4c9b-a3df-54a33764169d/application
 3. **Sophos** — Security Solutions Engineer | Saudi Arabia (Remote, Contract) | `Applied` *(prev Sophos: No, work auth KSA: No)* | https://jobs.ashbyhq.com/sophos/5d7e6bd5-2244-4ca2-ab86-9fc26fbe7c99/application
@@ -25,6 +25,8 @@
 9. **Sophos** — Senior Identity Engineer | India (Remote) | `Applied` *(prev Sophos: No, work auth India: Yes)* | https://jobs.ashbyhq.com/sophos/f34c05ba-361c-4096-9982-1541ac8b4ed1/application
 10. **Sophos** — DFIR Intake & Triage Engineer | India (Remote) | `Applied` *(prev Sophos: No, work auth India: Yes)* | https://jobs.ashbyhq.com/sophos/2ad69569-da32-4018-8d8e-ceb30a73c698/application
 11. **Recruito** — DevSecOps Engineer | India (Remote, `22.5–30 Lacs PA`) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-devsecops-engineer-recruito-bengaluru-5-to-8-years-301126035879
+12. **Delta Exchange** — Senior Cloud Security Engineer | India (Remote) | `Applied` *(Workable `?success` confirmed via Naukri; Current ₹13.68 LPA, Expected ₹36 LPA, Immediate)* | https://apply.workable.com/deltaexchange/j/C54EBF95B5/apply/
+13. **AJAIA** — Cloud Security & DevOps Engineer | India (Remote) | `Applied` *(Workable `?success` confirmed via Naukri)* | https://apply.workable.com/ajaia/j/5CDC8BCA86/apply/
 
 ### Additional Verified MENA Greenhouse Links (`Prepared`)
 11. **Black Duck Software** — Technical Success Manager (AppSec/SAST/DAST/SCA) | UAE (Dubai / Abu Dhabi) | `Prepared` | https://job-boards.greenhouse.io/blackduck/jobs/5478523008
