@@ -89,6 +89,9 @@ Use these exact values when filling public application forms:
 - **Spoken English:** Fluent / *"I can confidently lead technical discussions, explain security risks, and communicate recommendations in English."*
 - **Own Laptop/Desktop:** `Yes` — **`Dell Latitude 7480`** (`16 GB RAM`, `512 GB SSD`, `Windows 11`)
 - **LinkedIn URL (only when ATS marks it required):** `https://www.linkedin.com/in/sohel-islam-7491341a3`
+- **Fill-Every-Field & Technology-Years Rule:**
+  - **ALWAYS fill every known field on every form** (including age `29`, marital status `Married`, education `MCA IGNOU 2025` / `B.Tech JNTUH 2020`, total experience `5+ years`, current employer `Techstar Software Development India Pvt Ltd (Client: CBRE)`, notice `Immediate`, salary, address `Dhulian, Murshidabad, West Bengal, 742202, India`).
+  - **Technology Experience Rule:** For any technology **mentioned in Sohel's resume**, fill the **same years of experience as the corresponding job/role experience** (e.g., Java / Spring Boot / REST APIs / SQL / Backend = `5` yrs; AppSec / DevSecOps / AI security checks / release gates / HashiCorp Vault / Achilles = `1–2` yrs). **If a form asks about a technology NOT in Sohel's resume, STOP and ask Sohel — never guess!**
 
 ---
 

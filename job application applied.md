@@ -9,17 +9,21 @@
 ---
 
 ## 2027-01-02 (Day 3 — Non-Sales Remote AppSec / Product Security / Cloud Security)
-- **Applied (Confirmed Submitted — Naukri):** **5** *(running total: **33 confirmed `Applied`** across Days 1–3!)*
-- **Pre-Filled & Open in `JobHuntProfile` Chrome (CAPTCHA / Quick Submit):** **4** (*UltraViolet Cyber/Metmox, MoonPay, Motive/KeepTruckin, Domino Data Lab*)
-- **Recruiter / HR Emails Captured Today:** **4** *(see outreach drafts below — Gmail plugin not connected yet)*
-- **Process Upgrade:** Created **`SKILLS.md`** and added recruiter-email outreach + daily mail-check rules to **`agent.md`**.
+- **Applied (Confirmed Submitted — Naukri + Gmail Lever/Greenhouse Receipts):** **8** *(running total: **36 logged `Applied`** across Days 1–3!)*
+- **Gmail Audit (`sohelislambackup@gmail.com`, `newer_than:4d`):** **17 unique employer confirmation emails** verified across Days 1–3 *(0 interview invites/rejections yet; **0 emails for CoverGo** confirming it did not finish submitting)*
+- **Still Open in `JobHuntProfile` Chrome:** **1** (*Motive / KeepTruckin — Greenhouse*)
+- **Recruiter / HR Emails Captured Today:** **4** *(see outreach drafts below)*
+- **Process Upgrade:** Created **`SKILLS.md`** and added recruiter-email outreach, daily mail-check, and **Fill-Every-Field / Technology-Years** rules to **`agent.md`**.
 
-### Confirmed Submitted (`Applied`) — 5 New Roles Today
+### Confirmed Submitted (`Applied`) — 8 New Roles Today
 1. **Jypra Group** — Cyber Security Analyst | Remote / Hyderabad (3–6 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-cyber-security-analyst-jypra-group-hyderabad-3-to-6-years-011226021848
 2. **Nuventure Connect** — SOC Analyst | Remote (2–7 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-soc-analyst-nuventure-connect-remote-2-to-7-years-311226502994
 3. **First American** — Information Security Analyst | Remote / Bengaluru (5–9 yrs) | `Applied` *(Naukri confirmed • Recruiter: `vgayakwad@firstam.com`)* | https://www.naukri.com/job-listings-information-security-analyst-first-american-bengaluru-5-to-9-years-221226028399
 4. **ActionRich Business Solutions** — Product Security Engineer | Remote / Kochi (3–8 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-product-security-engineer-actionrich-business-solutions-kochi-3-to-8-years-011226026781
 5. **Wimoku** — Patching and Vulnerability Admin | Remote (5–10 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-patching-and-vulnerability-admin-wimoku-remote-5-to-10-years-031226505371
+6. **UltraViolet Cyber (Metmox)** — Splunk SOAR Engineer II | Remote (`Lever`) | `Applied` *(Gmail confirmed `8:04 AM`)* | https://jobs.lever.co/uvcyber/cbd89ddb-dcf3-4f85-b636-53f04194a8b7/apply
+7. **Domino AI (Domino Data Lab)** — Vulnerability Engineer | Remote (`Greenhouse`) | `Applied` *(Gmail confirmed `8:03 AM` • HR: `hr@dominodatalab.com`)* | https://job-boards.greenhouse.io/dominodatalab/jobs/8103605
+8. **MoonPay** — Information Security Engineer | Remote (`Lever`) | `Applied` *(Gmail confirmed `8:01 AM`)* | https://jobs.lever.co/moonpay/202dec29-039f-4211-8d8e-4ce8e36511ab/apply
 
 ### Recruiter / HR Emails Captured (Send Follow-Up Drafts)
 - **`vgayakwad@firstam.com`** — **First American** (`Information Security Analyst`, *already Applied on Naukri*)

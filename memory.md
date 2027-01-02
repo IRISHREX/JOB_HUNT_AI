@@ -16,9 +16,11 @@
   5. Attached to Sohel's live `JobHuntProfile` Chrome (`127.0.0.1:9222`), scanned 100+ fresh remote security postings on Naukri (non-sales only), confirmed **5 new `Applied` roles** (**Jypra Group**, **Nuventure Connect**, **First American**, **ActionRich**, **Wimoku**).
   6. Followed 7 Naukri external redirects (`UltraViolet Cyber/Metmox`, `MoonPay`, `Motive/KeepTruckin`, `Domino Data Lab`, `Vertex Inc.`, `Bacancy`), pre-filled **4 Lever/Greenhouse tabs** (`UltraViolet Cyber`, `MoonPay`, `Motive`, `Domino Data Lab`) in `JobHuntProfile` Chrome for CAPTCHA+Submit.
   7. Captured **4 real recruiter/HR emails**: `vgayakwad@firstam.com` (First American), `Mishra.Neha@net2source.co.in` (Net2Source), `AskHR@vertexinc.com` (Vertex Inc.), `hr@dominodatalab.com` (Domino Data Lab). Gmail plugin not connected yet — provided ready-to-send drafts.
-  8. Updated `agent.md`, `SKILLS.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
-- **Questions Asked:** Prompted Gmail plugin card for automated daily mail check + recruiter email outreach.
-- **How Completed:** **5 new confirmed `Applied`** on Day 3 (**33 total across Days 1–3**), **4 pre-filled tabs ready**, **4 recruiter emails captured**. `memory.md` remains well under the 300-line limit.
+  8. Added **Fill-Every-Field & Technology-Years Rule** to `agent.md`: always fill age (`29`), marital status (`Married`), education, total/tech experience (same yrs as role for resume techs; **ask Sohel** for non-resume techs).
+  9. Audited `sohelislambackup@gmail.com` inside `JobHuntProfile` Chrome (`newer_than:4d`, `in:anywhere`): verified **17 unique employer confirmation emails** across Days 1–3, including **3 brand-new confirmations today**: **UltraViolet Cyber (`8:04 AM`)**, **Domino AI / Data Lab (`8:03 AM`)**, and **MoonPay (`8:01 AM`)**. Confirmed **0 emails for CoverGo**. **Motive** tab remains open.
+  10. Updated `agent.md`, `SKILLS.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
+- **Questions Asked:** None needed (Gmail was already signed in inside `JobHuntProfile` Chrome).
+- **How Completed:** **8 confirmed `Applied` today** (**36 total logged `Applied` across Days 1–3**), **17 unique Gmail confirmation emails verified**, **4 recruiter emails captured**. `memory.md` remains well under the 300-line limit.
 
 ---
 
