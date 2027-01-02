@@ -107,8 +107,10 @@ Use these exact values when filling public application forms:
    - **NEVER solve, click through, wait out, or bypass CAPTCHAs** or bot verification checks. Stop immediately and inform the user so they can submit manually.
 4. **File Uploads in Remote Sandbox:**
    - If the remote browser sandbox blocks local PDF uploads, **do NOT try to bypass it**. Instead, deliver a clean **copy-paste application packet** with the exact resume file path (`/home/antigravity/Sohel_Islam_AppSec_DevSecOps_Resume.pdf`) and every form field pre-answered.
-5. **Email Outreach:**
-   - If the user wants outreach emails sent via Gmail and Gmail isn't connected, prompt them to connect the Gmail plugin first—otherwise provide ready-to-send email drafts.
+5. **Email Outreach & Daily Mail Check:**
+   - **Recruiter Email Rule:** On every job page, ATS posting, or career site, scan for any recruiter / HR / hiring-team email address. **Even after submitting on the ATS**, send a concise, tailored follow-up email (referencing the role, CBRE AppSec/DevSecOps highlights, `Immediate` notice, and attaching `Sohel_Islam_AppSec_DevSecOps_Resume.pdf`).
+   - **Daily Mail Check:** Every day after finishing applications, check `sohelislambackup@gmail.com` for application confirmations, recruiter replies, interview invites, screening links, or bounces—log actionable items in `memory.md` and highlight them to Sohel.
+   - If the **Gmail plugin** is connected, use it to search/read/send; if not connected yet, prompt Sohel to connect it via plugin card and provide ready-to-send email drafts in the meantime (never skip collecting recruiter emails).
 6. **Never fabricate submissions:**
    - Only mark a job as **`Applied`** in `job application applied.md` when a confirmation page/message was actually received (or confirmed by Sohel). Otherwise mark it **`Prepared (Ready to Submit)`**.
 
@@ -119,22 +121,17 @@ Use these exact values when filling public application forms:
 Every day when Sohel checks in (or triggers a daily run):
 
 0. **Git Sync — Fetch Before Starting:** Run `git fetch origin && git pull --rebase origin main` (or default branch) in **`https://github.com/IRISHREX/JOB_HUNT_AI.git`** so you always start with the latest `agent.md`, `job application applied.md`, `memory.md`, and resume files.
-1. **Deduplicate:** Read `/home/antigravity/job application applied.md` first so you never repeat previously tracked roles.
+1. **Deduplicate & Load Skills:** Read `job application applied.md` (never repeat previously tracked roles) and **`SKILLS.md`** (apply yesterday's selector fixes, traps avoided, and optimization rules).
 2. **Search (Target 10+ fresh roles — ALWAYS check Bayt, Naukrigulf & Naukri):** Always search **`bayt.com`**, **`naukrigulf.com`**, and **`naukri.com`** every run alongside direct public ATS portals (`jobs.ashbyhq.com`, `apply.workable.com`, `boards.greenhouse.io`, `jobs.lever.co`). Find 10+ active, 100% remote, **non-sales**, hands-on resume-aligned cybersecurity roles (AppSec/DevSecOps/Cloud Security first) across UAE/Dubai/Riyadh/GCC/MENA and India (**no LinkedIn**; ignore Wellfound unless requested).
-3. **Prepare / Apply (Follow Site Redirects):**
+3. **Prepare / Apply (Follow Site Redirects + Capture Recruiter Emails):**
    - Always follow **`"Apply on company site"` external redirects** from `bayt.com`, `naukrigulf.com`, and `naukri.com` and apply directly on the employer's ATS whenever open (no login wall, no CAPTCHA, upload supported).
+   - Extract any recruiter/hiring email found on the posting or career page and send a brief tailored email (even after applying on the ATS) or prepare a ready-to-send draft if Gmail isn't connected.
    - If a portal requires login, open it in a separate tab inside `JobHuntProfile` Chrome (`127.0.0.1:9222`) and pause for Sohel to sign in, then continue immediately.
    - For CAPTCHAs / anti-bot gates or missing personal answers, stop and hand off cleanly to Sohel (never bypass CAPTCHAs or fabricate answers).
-4. **Log Results:** Append the day's entry to `/home/antigravity/job application applied.md` with:
-   - **Date**
-   - **Daily Count** (`Applied` vs `Prepared — Ready to Submit`)
-   - **One-liner per job:** `Company — Role | Region/Mode | Status | Link`
-5. **Update Memory (`memory.md`):** Append the date, task name, steps taken, questions asked, and how it was completed to `/home/antigravity/memory.md`. **STRICT LIMIT: 300 lines max** — delete the oldest entries before adding new ones if it would exceed 300 lines.
-6. **Git Sync — Commit & Push After Daily Run:** Once all job applications/packets and logs are done for the day, commit and push updated files (`agent.md`, `job application applied.md`, `memory.md`, resume HTML/PDF) to **`https://github.com/IRISHREX/JOB_HUNT_AI.git`**.
-7. **Inform the User:** Every daily reply must clearly state:
-   - Today's date
-   - How many applications were **actually submitted (`Applied`)**
-   - How many are **ready for one-click submission (`Prepared`)**
-   - A clean one-liner list of every company and role from today's batch
-   - Whether changes were pushed to `IRISHREX/JOB_HUNT_AI` (or any push/auth blocker)
-   - Any open questions or blockers (missing hardware specs, CAPTCHA, login/OTP needed)
+4. **Daily Mail Check:** After applying, check `sohelislambackup@gmail.com` (via Gmail plugin if connected, or flag for Sohel) for confirmations, interview requests, assessments, or bounces.
+5. **Log Results:** Append the day's entry to `job application applied.md` with **Date**, **Daily Count**, **Recruiter Emails Found/Sent**, and one-liner per job (`Company — Role | Region/Mode | Status | Link`).
+6. **Update Memory (`memory.md`) & Improve `SKILLS.md`:**
+   - Append the date, task name, steps taken, questions asked, and outcome to `memory.md` (**STRICT LIMIT: 300 lines max**).
+   - Append **what worked, what failed, and 1–3 concrete improvements** to **`SKILLS.md`** so each day gets faster, cleaner, and higher-signal.
+7. **Git Sync — Commit & Push After Daily Run:** Commit and push updated files (`agent.md`, `SKILLS.md`, `job application applied.md`, `memory.md`, resume HTML/PDF) to **`https://github.com/IRISHREX/JOB_HUNT_AI.git`**.
+8. **Inform the User:** Every daily reply must clearly state date, `Applied` count, `Prepared` count, recruiter emails found/sent, mail-check highlights, clean job list, GitHub push status, and any open blockers.

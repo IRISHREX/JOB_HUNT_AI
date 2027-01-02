@@ -5,6 +5,21 @@
 
 ---
 
+## 2027-01-02 — Session 4: Day 3 Setup (`SKILLS.md`, Recruiter Email Rule & Non-Sales AppSec Batch)
+
+### Task 11: Create `SKILLS.md`, Update `agent.md` & Prepare 8 Fresh Non-Sales Roles
+- **Steps Taken:**
+  1. Fetched & rebased `IRISHREX/JOB_HUNT_AI` (`main`, already up to date).
+  2. Created **`SKILLS.md`** documenting all verified selectors, traps (`Hyderabad, Sindh, Pakistan` autocomplete, CoverGo radio bug, Bayt slug search & external redirects, Naukri chatbot handoff, `g-recaptcha-response` textarea filter), and daily self-improvement log.
+  3. Updated **`agent.md`** with mandatory **recruiter email extraction & outreach** (even after ATS apply), **daily mail check** (`sohelislambackup@gmail.com`), and **`SKILLS.md` read/update loop**.
+  4. Verified & scanned **8 fresh non-sales hands-on AppSec / Product Security / Threat & Vuln roles** (zero recruiter emails publicly exposed on those ATS pages): **Sun King**, **BETBY**, **Deblock**, **Commure**, **Phantom** (Product + Platform Security), **Cape**, and **Polymarket**. Noted `Perplexity` requires a take-home exercise URL (tracked/skipped).
+  5. Prompted user to connect the **Gmail plugin** (for automated daily mail check + recruiter email outreach) and launch `JobHuntProfile` Chrome (`127.0.0.1:9222`) for high-conversion signed-in Naukri/Bayt/Naukrigulf runs.
+  6. Committed and pushed `agent.md`, `SKILLS.md`, `job application applied.md`, and `memory.md` to `IRISHREX/JOB_HUNT_AI`.
+- **Questions Asked:** Prompted Gmail plugin card + `JobHuntProfile` Chrome launch for continuing Day 3 applications.
+- **How Completed:** **0 new confirmed `Applied`** yet today (**28 total across Day 1 + Day 2**), **8 fresh non-sales roles `Prepared`**, **`SKILLS.md` created**, rules pushed. `memory.md` remains well under the 300-line limit.
+
+---
+
 ## 2027-01-01 — Session 3: Day 2 Arab / Dubai / UAE / Riyadh Focus (10 Confirmed Applications)
 
 ### Task 10: Git Sync, Chrome Launch Rule & 10 Fresh MENA Applications

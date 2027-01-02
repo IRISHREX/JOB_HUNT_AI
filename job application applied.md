@@ -8,6 +8,24 @@
 
 ---
 
+## 2027-01-02 (Day 3 — Non-Sales Remote AppSec / Product Security / Cloud Security)
+- **Applied (Confirmed Submitted):** **0** *(awaiting `JobHuntProfile` Chrome CDP for signed-in Naukri/Bayt/Naukrigulf + Gmail plugin for daily mail check & recruiter emails)*
+- **Prepared (Verified Live Non-Sales Roles Ready to Submit):** **8**
+- **Recruiter Emails Found:** `0` publicly listed on these 8 ATS pages *(scanning enabled on every posting going forward)*
+- **Process Upgrade:** Created **`SKILLS.md`** and added recruiter-email outreach + daily mail-check rules to **`agent.md`**.
+
+### Prepared / Verified Live Roles — 8 Non-Sales Technical Roles
+1. **Sun King** — Application Security Engineer | Remote (India) | `Prepared` *(Pinpoint react-select Country=`India` needed)* | https://sunking.pinpointhq.com/postings/f94189cb-f842-4064-a867-5db2943a3ef1/applications/new
+2. **BETBY** — Senior Product Security Engineer | Remote (Global) | `Prepared` *(Workable; EUR 3,000/mo, English Fluent, Russian None)* | https://apply.workable.com/betby/j/8BFB21068F/apply/
+3. **Deblock** — Senior Security Engineer | Remote (Global) | `Prepared` *(Workable; zero custom questions)* | https://apply.workable.com/deblock/j/9F6A1584CE/apply/
+4. **Commure** — Security Engineer, Threat & Vulnerability Management | India (Gurugram) | `Prepared` *(Ashby; sponsorship check)* | https://jobs.ashbyhq.com/commure/e527db6b-fed8-4321-b500-8f783ddefa48/application
+5. **Phantom** — Staff Product Security Engineer | Remote | `Prepared` *(Ashby; stretch role)* | https://jobs.ashbyhq.com/phantom/7a9e300a-14bd-489f-aad8-7d1360941e80/application
+6. **Phantom** — Staff Platform Security Engineer | Remote | `Prepared` *(Ashby; stretch role)* | https://jobs.ashbyhq.com/phantom/504baea1-48c7-458d-9f45-36e24dbf7035/application
+7. **Cape** — Security Engineer, Product Security | Remote | `Prepared` *(Ashby)* | https://jobs.ashbyhq.com/cape/6311bc82-157b-48f5-9b05-a4bf6c2d0b3f/application
+8. **Polymarket** — Staff Security Engineer, Application Security | Remote | `Prepared` *(Ashby; NYC travel check)* | https://jobs.ashbyhq.com/polymarket/4c39c946-27cd-474b-bbc3-a6b21571a1f4/application
+
+---
+
 ## 2027-01-01 (Day 2 — Arab / Dubai / UAE / Riyadh Focus)
 - **Applied (Confirmed Submitted — `FormSubmitSuccess` / Naukri / Workable `?success`):** **13** *(8 Arab/Dubai/UAE/Riyadh/Saudi Arabia + 5 Remote India security)*
 - **In Progress (Naukri Screening Chatbot Open):** **3** (*Network Intelligence India, Veripark, Cogniblaze Digital*)
