@@ -13,10 +13,12 @@
   2. Created **`SKILLS.md`** documenting all verified selectors, traps (`Hyderabad, Sindh, Pakistan` autocomplete, CoverGo radio bug, Bayt slug search & external redirects, Naukri chatbot handoff, `g-recaptcha-response` textarea filter), and daily self-improvement log.
   3. Updated **`agent.md`** with mandatory **recruiter email extraction & outreach** (even after ATS apply), **daily mail check** (`sohelislambackup@gmail.com`), and **`SKILLS.md` read/update loop**.
   4. Verified & scanned **8 fresh non-sales hands-on AppSec / Product Security / Threat & Vuln roles** (zero recruiter emails publicly exposed on those ATS pages): **Sun King**, **BETBY**, **Deblock**, **Commure**, **Phantom** (Product + Platform Security), **Cape**, and **Polymarket**. Noted `Perplexity` requires a take-home exercise URL (tracked/skipped).
-  5. Prompted user to connect the **Gmail plugin** (for automated daily mail check + recruiter email outreach) and launch `JobHuntProfile` Chrome (`127.0.0.1:9222`) for high-conversion signed-in Naukri/Bayt/Naukrigulf runs.
-  6. Committed and pushed `agent.md`, `SKILLS.md`, `job application applied.md`, and `memory.md` to `IRISHREX/JOB_HUNT_AI`.
-- **Questions Asked:** Prompted Gmail plugin card + `JobHuntProfile` Chrome launch for continuing Day 3 applications.
-- **How Completed:** **0 new confirmed `Applied`** yet today (**28 total across Day 1 + Day 2**), **8 fresh non-sales roles `Prepared`**, **`SKILLS.md` created**, rules pushed. `memory.md` remains well under the 300-line limit.
+  5. Attached to Sohel's live `JobHuntProfile` Chrome (`127.0.0.1:9222`), scanned 100+ fresh remote security postings on Naukri (non-sales only), confirmed **5 new `Applied` roles** (**Jypra Group**, **Nuventure Connect**, **First American**, **ActionRich**, **Wimoku**).
+  6. Followed 7 Naukri external redirects (`UltraViolet Cyber/Metmox`, `MoonPay`, `Motive/KeepTruckin`, `Domino Data Lab`, `Vertex Inc.`, `Bacancy`), pre-filled **4 Lever/Greenhouse tabs** (`UltraViolet Cyber`, `MoonPay`, `Motive`, `Domino Data Lab`) in `JobHuntProfile` Chrome for CAPTCHA+Submit.
+  7. Captured **4 real recruiter/HR emails**: `vgayakwad@firstam.com` (First American), `Mishra.Neha@net2source.co.in` (Net2Source), `AskHR@vertexinc.com` (Vertex Inc.), `hr@dominodatalab.com` (Domino Data Lab). Gmail plugin not connected yet — provided ready-to-send drafts.
+  8. Updated `agent.md`, `SKILLS.md`, `job application applied.md`, and `memory.md`, then committed and pushed to `IRISHREX/JOB_HUNT_AI`.
+- **Questions Asked:** Prompted Gmail plugin card for automated daily mail check + recruiter email outreach.
+- **How Completed:** **5 new confirmed `Applied`** on Day 3 (**33 total across Days 1–3**), **4 pre-filled tabs ready**, **4 recruiter emails captured**. `memory.md` remains well under the 300-line limit.
 
 ---
 

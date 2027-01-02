@@ -9,13 +9,33 @@
 ---
 
 ## 2027-01-02 (Day 3 — Non-Sales Remote AppSec / Product Security / Cloud Security)
-- **Applied (Confirmed Submitted):** **0** *(awaiting `JobHuntProfile` Chrome CDP for signed-in Naukri/Bayt/Naukrigulf + Gmail plugin for daily mail check & recruiter emails)*
-- **Prepared (Verified Live Non-Sales Roles Ready to Submit):** **8**
-- **Recruiter Emails Found:** `0` publicly listed on these 8 ATS pages *(scanning enabled on every posting going forward)*
+- **Applied (Confirmed Submitted — Naukri):** **5** *(running total: **33 confirmed `Applied`** across Days 1–3!)*
+- **Pre-Filled & Open in `JobHuntProfile` Chrome (CAPTCHA / Quick Submit):** **4** (*UltraViolet Cyber/Metmox, MoonPay, Motive/KeepTruckin, Domino Data Lab*)
+- **Recruiter / HR Emails Captured Today:** **4** *(see outreach drafts below — Gmail plugin not connected yet)*
 - **Process Upgrade:** Created **`SKILLS.md`** and added recruiter-email outreach + daily mail-check rules to **`agent.md`**.
 
-### Prepared / Verified Live Roles — 8 Non-Sales Technical Roles
-1. **Sun King** — Application Security Engineer | Remote (India) | `Prepared` *(Pinpoint react-select Country=`India` needed)* | https://sunking.pinpointhq.com/postings/f94189cb-f842-4064-a867-5db2943a3ef1/applications/new
+### Confirmed Submitted (`Applied`) — 5 New Roles Today
+1. **Jypra Group** — Cyber Security Analyst | Remote / Hyderabad (3–6 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-cyber-security-analyst-jypra-group-hyderabad-3-to-6-years-011226021848
+2. **Nuventure Connect** — SOC Analyst | Remote (2–7 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-soc-analyst-nuventure-connect-remote-2-to-7-years-311226502994
+3. **First American** — Information Security Analyst | Remote / Bengaluru (5–9 yrs) | `Applied` *(Naukri confirmed • Recruiter: `vgayakwad@firstam.com`)* | https://www.naukri.com/job-listings-information-security-analyst-first-american-bengaluru-5-to-9-years-221226028399
+4. **ActionRich Business Solutions** — Product Security Engineer | Remote / Kochi (3–8 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-product-security-engineer-actionrich-business-solutions-kochi-3-to-8-years-011226026781
+5. **Wimoku** — Patching and Vulnerability Admin | Remote (5–10 yrs) | `Applied` *(Naukri confirmed)* | https://www.naukri.com/job-listings-patching-and-vulnerability-admin-wimoku-remote-5-to-10-years-031226505371
+
+### Recruiter / HR Emails Captured (Send Follow-Up Drafts)
+- **`vgayakwad@firstam.com`** — **First American** (`Information Security Analyst`, *already Applied on Naukri*)
+- **`Mishra.Neha@net2source.co.in`** — **Net2Source LLP** (`Senior InfoSec Analyst / WAF Engineer`, *Naukri chatbot waiting*)
+- **`AskHR@vertexinc.com`** — **Vertex Inc.** (`AI Security Engineer, Information Security — Remote IND`, *Workday*)
+- **`hr@dominodatalab.com`** — **Domino Data Lab** (`Vulnerability Engineer — Remote`, *Greenhouse pre-filled*)
+
+### Pre-Filled Open Tabs in `JobHuntProfile` Chrome (CAPTCHA + Submit)
+6. **UltraViolet Cyber (Metmox)** — Splunk SOAR Engineer II | Remote (`Lever`) | https://jobs.lever.co/uvcyber/cbd89ddb-dcf3-4f85-b636-53f04194a8b7/apply
+7. **MoonPay** — Information Security Engineer | Remote (`Lever`) | https://jobs.lever.co/moonpay/202dec29-039f-4211-8d8e-4ce8e36511ab/apply
+8. **Motive (KeepTruckin)** — Security Engineer (Product Security) | Remote (`Greenhouse`) | https://job-boards.greenhouse.io/gomotive/jobs/8975955002
+9. **Domino Data Lab** — Vulnerability Engineer | Remote (`Greenhouse`) | https://job-boards.greenhouse.io/dominodatalab/jobs/8103605
+
+### Prepared / Verified Live Roles — Additional 9 Non-Sales Technical Roles
+10. **Bacancy Technology** — Cyber Security / AWS Security Architect | Remote (`Keka`) | https://bacancy.keka.com/careers/jobdetails/172525
+11. **Sun King** — Application Security Engineer | Remote (India, `Pinpoint`) | https://sunking.pinpointhq.com/postings/f94189cb-f842-4064-a867-5db2943a3ef1/applications/new
 2. **BETBY** — Senior Product Security Engineer | Remote (Global) | `Prepared` *(Workable; EUR 3,000/mo, English Fluent, Russian None)* | https://apply.workable.com/betby/j/8BFB21068F/apply/
 3. **Deblock** — Senior Security Engineer | Remote (Global) | `Prepared` *(Workable; zero custom questions)* | https://apply.workable.com/deblock/j/9F6A1584CE/apply/
 4. **Commure** — Security Engineer, Threat & Vulnerability Management | India (Gurugram) | `Prepared` *(Ashby; sponsorship check)* | https://jobs.ashbyhq.com/commure/e527db6b-fed8-4321-b500-8f783ddefa48/application
