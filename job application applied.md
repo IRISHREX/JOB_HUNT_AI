@@ -25,11 +25,11 @@
 7. **Domino AI (Domino Data Lab)** — Vulnerability Engineer | Remote (`Greenhouse`) | `Applied` *(Gmail confirmed `8:03 AM` • HR: `hr@dominodatalab.com`)* | https://job-boards.greenhouse.io/dominodatalab/jobs/8103605
 8. **MoonPay** — Information Security Engineer | Remote (`Lever`) | `Applied` *(Gmail confirmed `8:01 AM`)* | https://jobs.lever.co/moonpay/202dec29-039f-4211-8d8e-4ce8e36511ab/apply
 
-### Recruiter / HR Emails Captured (Send Follow-Up Drafts)
-- **`vgayakwad@firstam.com`** — **First American** (`Information Security Analyst`, *already Applied on Naukri*)
-- **`Mishra.Neha@net2source.co.in`** — **Net2Source LLP** (`Senior InfoSec Analyst / WAF Engineer`, *Naukri chatbot waiting*)
-- **`AskHR@vertexinc.com`** — **Vertex Inc.** (`AI Security Engineer, Information Security — Remote IND`, *Workday*)
-- **`hr@dominodatalab.com`** — **Domino Data Lab** (`Vulnerability Engineer — Remote`, *Greenhouse pre-filled*)
+### Recruiter / HR Emails Sent (`sohelislambackup@gmail.com` w/ Resume PDF Attached) — 4 Sent
+- **`vgayakwad@firstam.com`** — **First American** (`Information Security Analyst`) | `Sent`
+- **`Mishra.Neha@net2source.co.in`** — **Net2Source LLP** (`Senior InfoSec Analyst / WAF Engineer`) | `Sent`
+- **`AskHR@vertexinc.com`** — **Vertex Inc.** (`AI Security Engineer, Information Security — Remote IND`) | `Sent`
+- **`hr@dominodatalab.com`** — **Domino Data Lab** (`Vulnerability Engineer — Remote`) | `Sent`
 
 ### Pre-Filled Open Tabs in `JobHuntProfile` Chrome (CAPTCHA + Submit)
 6. **UltraViolet Cyber (Metmox)** — Splunk SOAR Engineer II | Remote (`Lever`) | https://jobs.lever.co/uvcyber/cbd89ddb-dcf3-4f85-b636-53f04194a8b7/apply
